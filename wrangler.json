@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "jp-paus",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "2efc4d59-b84c-4656-90a9-e458292771ae",
+			"database_name": "jp-paus"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
